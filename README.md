@@ -26,7 +26,7 @@ The title, left menu, update-log panel and sort bar are cut from the screenshot 
 
 Menu entries pick their icon from `--class`. Real logos live in `deepwoken/icons/` as 72x72 PNGs with transparency (the size `theme.txt` asks for), each next to its SVG source:
 
-`arch` · `artix` · `bazzite` · `cachyos` · `debian` · `fedora` · `gentoo` · `gnu-linux` (Tux) · `linuxmint` · `redhat` · `ubuntu` · `void` · `windows` · `zorin` — plus the `unknown.png` fallback.
+`arch` · `artix` · `bazzite` · `cachyos` · `debian` · `fedora` · `gentoo` · `linuxmint` · `redhat` · `tux` · `ubuntu` · `void` · `windows` · `zorin` — plus the `unknown.png` fallback.
 
 GRUB takes the class from `GRUB_DISTRIBUTOR` (first word, lowercased, non-alphanumerics turned into `_`), so the file name has to match it: Arch boots as `arch.png`, Linux Mint as `linuxmint.png`, Debian as `debian.png`. Add `<name>.png` for another distro, or point an entry at an existing icon with `--class`.
 
