@@ -1,0 +1,31 @@
+# Deepwoken character-select style GRUB theme
+# Layout measured from a 1920x1080 screenshot. Set GRUB_GFXMODE=1920x1080.
+# The title, left menu, update-log panel and sort bar are baked into background.png.
+
+title-text: ""
+desktop-image: "background.png"
+desktop-color: "#101712"
+terminal-font: "Unifont Regular 16"
+
+# One column of cards, same position and size as the first column in the game
+# (card 400x124, 19px gap, starting at x=533 y=124).
++ boot_menu {
+    left = 533
+    top = 124
+    width = 400
+    height = 568
+    item_height = 124
+    item_spacing = 19
+    # icon sits 48px in, 72px wide, text starts at 48+72+11 = 131px (as in the game)
+    item_padding = 48
+    icon_width = 72
+    icon_height = 72
+    item_icon_space = 11
+    item_font = "Roboto Slab Regular 16"
+    selected_item_font = "Roboto Slab Regular 16"
+    item_color = "#F4F5F0"
+    selected_item_color = "#FFFFFF"
+    item_pixmap_style = "item_*.png"
+    selected_item_pixmap_style = "select_*.png"
+    scrollbar = false
+}
