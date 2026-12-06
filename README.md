@@ -33,7 +33,7 @@ GRUB takes the class from `GRUB_DISTRIBUTOR` (first word, lowercased, non-alphan
 To regenerate a PNG from its SVG:
 
 ```bash
-rsvg-convert -w 72 -h 72 -o deepwoken/icons/arch.png deepwoken/icons/archlinux.svg
+rsvg-convert -w 72 -h 72 -o deepwoken/icons/arch.png deepwoken/icons/arch.svg
 ```
 
 ## Known differences from the game
